@@ -5,5 +5,15 @@
   <channel>
     <title>Judo</title>
     <language>fr</language>
+    <item>
+      <title>Judo 1.2.0</title>
+      <pubDate>Wed, 09 Dec 2026 09:53:57 +0100</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Judo fonctionne aussi sur macOS 15 (Sequoia) et sur les Mac Intel.</li><li>Judo se met à jour tout seul : il propose chaque nouvelle version, que l'on installe d'un clic ; menu Judo › Rechercher les mises à jour…, réglages dans Préférences › Général.</li><li>Avant de transformer la base pour une nouvelle version, Judo en garde une copie ; une ancienne version de Judo refuse d'ouvrir une base plus récente au lieu de l'abîmer.</li></ul>
+]]></description>
+      <enclosure url="https://jlblaise.github.io/judo-mises-a-jour/versions/Judo-1.2.0-2.zip" type="application/octet-stream" length="12692480" sparkle:edSignature="1cJdpC8tsfaVl+w9ZKIwfOYo5GEt5ycFlpvzfkV0mCEj3wepUGSMP9pphDhK9LHQdihVaVcs2GndxMdHjvjXBQ=="/>
+    </item>
   </channel>
 </rss>
