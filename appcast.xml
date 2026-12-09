@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fichier d'annonce des mises à jour de Judo, lu par Sparkle.
+     Il est rempli par le script de publication : ne pas le modifier à la main. -->
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Judo</title>
+    <language>fr</language>
+  </channel>
+</rss>
