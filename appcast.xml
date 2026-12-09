@@ -6,12 +6,11 @@
     <title>Judo</title>
     <language>fr</language>
     <item>
-      <title>Judo 1.2.1 (essai)</title>
+      <title>Judo 1.2.1</title>
       <pubDate>Wed, 09 Dec 2026 11:11:11 +0100</pubDate>
       <sparkle:version>3</sparkle:version>
       <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <sparkle:channel>beta</sparkle:channel>
       <description><![CDATA[<ul><li>version d'essai de la mise à jour automatique, sans autre changement.</li></ul>
 ]]></description>
       <enclosure url="https://jlblaise.github.io/judo-mises-a-jour/versions/Judo-1.2.1-3.zip" type="application/octet-stream" length="12692513" sparkle:edSignature="5NR2TccsaGO/gnTe7JoeifkcysKPER4xMvT5TrYsQQhPTAVIRg1YyROUrGZMAWdCPvOPQ4EaoOKSb8vGPy+VBg=="/>
