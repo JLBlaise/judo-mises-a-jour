@@ -6,12 +6,11 @@
     <title>Judo</title>
     <language>fr</language>
     <item>
-      <title>Judo 1.2.2 (essai)</title>
+      <title>Judo 1.2.2</title>
       <pubDate>Wed, 09 Dec 2026 13:17:08 +0100</pubDate>
       <sparkle:version>4</sparkle:version>
       <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <sparkle:channel>beta</sparkle:channel>
       <description><![CDATA[<ul><li>« Top départ » et « Vérification assistante » ne font plus qu'une étape, « Vérification assistante », dans toutes les checklists ; une carte SExt ou SSCrea compte donc une étape de moins.</li><li>Le menu Support (SExt, SSCrea) est classé par ordre alphabétique des codes, comme le menu Catégorie, dans la fenêtre « Nouvelle carte » comme dans la fiche.</li></ul>
 ]]></description>
       <enclosure url="https://jlblaise.github.io/judo-mises-a-jour/versions/Judo-1.2.2-4.zip" type="application/octet-stream" length="12702325" sparkle:edSignature="AXjwp6+VhiDiQCqc8MpAlEL793zVrhyG8YDE1BIjn/j6tnXyu6ru8NqmqAgQ0iyAMGpDnd0UCm05wRDedwOdBg=="/>
